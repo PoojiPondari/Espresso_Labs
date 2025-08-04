@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/19b56614-6232-431a-8922-b8d08ed22492
+
 # Real-Time Chat Application
 
 A real-time chat application built with ReactJS, TypeScript, Node.js, Express, and Socket.IO that allows users to join different chat rooms and interact in real-time.
