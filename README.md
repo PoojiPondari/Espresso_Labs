@@ -56,21 +56,51 @@ Espreso_assesment/
 ### Prerequisites
 - Node.js (v16 or higher)
 - npm or yarn
-- Google OAuth credentials
 
-### Backend Setup
+### Quick Start (Recommended)
 
-1. Navigate to the server directory:
+**For Windows:**
 ```bash
-cd server
+.\setup.bat
 ```
 
-2. Install dependencies:
+**For Linux/macOS:**
 ```bash
-npm install
+chmod +x setup.sh
+./setup.sh
 ```
 
-3. Create a `.env` file in the server directory:
+**Manual Setup:**
+
+1. **Install dependencies:**
+```bash
+npm run install:all
+```
+
+2. **Start the application:**
+```bash
+npm run dev
+```
+
+3. **Access the application:**
+- Frontend: http://localhost:3000
+- Backend API: http://localhost:3001
+
+### Development Mode Features
+
+The application is configured to work in **development mode** without requiring Google OAuth setup:
+
+- ✅ **Mock Authentication**: Automatically logs in as "Demo User"
+- ✅ **Real-time Messaging**: Full Socket.IO functionality
+- ✅ **Room Management**: Create and join chat rooms
+- ✅ **Online Users**: See who's currently in each room
+
+### Production Setup (Optional)
+
+To enable Google OAuth authentication:
+
+1. **Set up Google OAuth credentials** at [Google Cloud Console](https://console.cloud.google.com/)
+2. **Create a `.env` file** in the server directory:
 ```env
 PORT=3001
 GOOGLE_CLIENT_ID=your_google_client_id
@@ -78,28 +108,7 @@ GOOGLE_CLIENT_SECRET=your_google_client_secret
 SESSION_SECRET=your_session_secret
 FRONTEND_URL=http://localhost:3000
 ```
-
-4. Start the development server:
-```bash
-npm run dev
-```
-
-### Frontend Setup
-
-1. Navigate to the client directory:
-```bash
-cd client
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Start the development server:
-```bash
-npm start
-```
+3. **Restart the servers** to enable OAuth authentication
 
 ### Google OAuth Setup
 
